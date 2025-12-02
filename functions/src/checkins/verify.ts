@@ -1,5 +1,6 @@
 import * as functions from 'firebase-functions';
 import * as admin from 'firebase-admin';
+import { sendRankUpNotification } from '../notifications/send';
 
 const db = admin.firestore();
 
@@ -172,7 +173,8 @@ export const processRewards = functions.firestore
           pirateRank: newRank,
         });
 
-        // TODO: Send rank up notification
+        // Send rank up notification
+        await sendRankUpNotification(userId, newRank);
         functions.logger.info(`User ${userId} ranked up to ${newRank}`);
       }
 

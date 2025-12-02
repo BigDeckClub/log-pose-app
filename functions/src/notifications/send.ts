@@ -207,15 +207,17 @@ async function sendNotificationInternal(
     const pushTokens: string[] = settings.pushTokens || [];
     if (pushTokens.length === 0) return;
 
-    // Send to first token (for simplicity)
-    await admin.messaging().send({
-      token: pushTokens[0],
+    // Send to all tokens
+    const messages = pushTokens.map((token) => ({
+      token,
       notification: {
         title: notification.title,
         body: notification.body,
       },
       data: notification.data || {},
-    });
+    }));
+
+    await admin.messaging().sendEach(messages);
 
     // Store notification
     await db.collection('notifications').add({

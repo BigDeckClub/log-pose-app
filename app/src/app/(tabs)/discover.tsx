@@ -35,7 +35,7 @@ const mockBars: Bar[] = [
   },
   {
     id: '2',
-    name: 'Partys Bar',
+    name: "Party's Bar",
     opName: 'Makino\'s Bar',
     description: 'A cozy village bar with great atmosphere',
     address: '456 Main Street',

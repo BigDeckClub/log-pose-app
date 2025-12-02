@@ -17,7 +17,7 @@ interface LeaderboardEntry {
  * Runs on a schedule (every hour)
  */
 export const updateRankings = functions.pubsub
-  .schedule('every 1 hours')
+  .schedule('every 1 hour')
   .onRun(async () => {
     try {
       const now = new Date();
