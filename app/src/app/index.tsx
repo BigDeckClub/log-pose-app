@@ -1,5 +1,5 @@
 import { Redirect } from 'expo-router';
-import { View, Text, StyleSheet, Image } from 'react-native';
+import { View, Text, StyleSheet } from 'react-native';
 
 import { useAuthStore } from '@/store/authStore';
 import { Button } from '@/components/common/Button';

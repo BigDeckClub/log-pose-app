@@ -10,7 +10,6 @@ import {
 
 import { Card } from '@/components/common/Card';
 import { Button } from '@/components/common/Button';
-import { useAuthStore } from '@/store/authStore';
 import { colors } from '@/theme/colors';
 import type { CrewMember } from '@/types/crew';
 
@@ -40,7 +39,6 @@ const mockMembers: CrewMember[] = [
 ];
 
 export default function CrewScreen() {
-  const { user } = useAuthStore();
   const [hasCrew] = useState(true); // Mock state
   const [members] = useState<CrewMember[]>(mockMembers);
 

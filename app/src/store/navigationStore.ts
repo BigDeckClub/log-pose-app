@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { calculateBearing, getRelativeBearing } from '@/services/compass';
+import { calculateBearing } from '@/services/compass';
 
 interface Destination {
   id: string;

@@ -158,7 +158,7 @@ export const processRewards = functions.firestore
   .document('checkins/{checkinId}')
   .onCreate(async (snap, context) => {
     const checkin = snap.data();
-    const { userId, berriesEarned } = checkin;
+    const { userId } = checkin;
 
     try {
       // Check for rank up

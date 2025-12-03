@@ -3,8 +3,6 @@ import { View, StyleSheet } from 'react-native';
 import Animated, {
   useAnimatedStyle,
   withSpring,
-  interpolate,
-  useSharedValue,
   useDerivedValue,
 } from 'react-native-reanimated';
 

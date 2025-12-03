@@ -10,7 +10,6 @@ import {
   orderBy,
   limit,
   Timestamp,
-  DocumentData,
 } from 'firebase/firestore';
 import { db } from './config';
 import type { User, PirateRank } from '@/types/user';
